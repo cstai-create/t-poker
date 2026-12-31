@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="24dp"
+    android:background="#1B5E20">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="德州扑克"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="单机版 · Texas Hold'em"
+        android:textSize="14sp"
+        android:textColor="#A5D6A7"
+        android:layout_marginBottom="24dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="玩家人数（2 - 10）"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF" />
+
+    <NumberPicker
+        android:id="@+id/npPlayers"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="初始筹码（100 - 10000）"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF" />
+
+    <SeekBar
+        android:id="@+id/sbChips"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="99" />
+
+    <TextView
+        android:id="@+id/tvChipsVal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="初始筹码: 1000"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#FFE082"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/btnStart"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="开始游戏"
+        android:textSize="18sp" />
+</LinearLayout>
